@@ -1,0 +1,98 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db-01",
+    "description": "Production database is down and unreachable",
+    "reported_by": "user1",
+    "timestamp": "2026-04-25T10:00:00Z",
+    "assigned_team": "DB Team"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple failed login attempts detected",
+    "reported_by": "user2",
+    "timestamp": "2026-04-25T11:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "Application throwing error in checkout module",
+    "reported_by": "user3",
+    "timestamp": "2026-04-25T12:00:00Z",
+    "assigned_team": "App Team"
+  },
+  {
+    "id": "INC004",
+    "title": "Network switch offline in DC rack B",
+    "description": "Switch is down causing outage",
+    "reported_by": "user4",
+    "timestamp": "2026-04-25T13:00:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Malware detected in system",
+    "reported_by": "user5",
+    "timestamp": "2026-04-25T14:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout Stripe API 503",
+    "description": "API is failing with timeout error",
+    "reported_by": "user6",
+    "timestamp": "2026-04-25T15:00:00Z",
+    "assigned_team": "App Team"
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "Network is slow and degraded",
+    "reported_by": "user7",
+    "timestamp": "2026-04-25T16:00:00Z",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by employees",
+    "description": "Users received suspicious emails",
+    "reported_by": "user8",
+    "timestamp": "2026-04-25T17:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow P95 latency 4.2s",
+    "description": "Performance issue observed",
+    "reported_by": "user9",
+    "timestamp": "2026-04-25T18:00:00Z",
+    "assigned_team": "App Team"
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed non-production",
+    "description": "Low priority issue",
+    "reported_by": "user10",
+    "timestamp": "2026-04-25T19:00:00Z",
+    "assigned_team": "App Team"
+  },
+  {
+    "id": "INC011",
+    "title": "Firewall rule misconfiguration found",
+    "description": "Minor security issue",
+    "reported_by": "user11",
+    "timestamp": "2026-04-25T20:00:00Z",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on network",
+    "description": "Network connectivity issue",
+    "reported_by": "user12",
+    "timestamp": "2026-04-25T21:00:00Z",
+    "assigned_team": "Network Team"
+  }
+]

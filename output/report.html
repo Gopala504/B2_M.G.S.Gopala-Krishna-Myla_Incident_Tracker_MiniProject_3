@@ -1,0 +1,270 @@
+
+        <html>
+        <head>
+        <title>Incident Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f6f8;
+                padding: 20px;
+            }
+
+            h2 {
+                color: #2c3e50;
+            }
+
+            .card {
+                display: inline-block;
+                padding: 15px 20px;
+                margin: 10px;
+                border-radius: 8px;
+                font-weight: bold;
+                background-color: #ffffff;
+                box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+            }
+
+            .section {
+                background-color: #ffffff;
+                padding: 15px;
+                margin-top: 20px;
+                border-radius: 8px;
+                box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+            }
+
+            .badge {
+                display: inline-block;
+                padding: 8px 12px;
+                margin: 6px;
+                border-radius: 20px;
+                font-weight: bold;
+                background-color: #eef2f7;
+            }
+
+            .type-badge {
+                color: #2c3e50;
+                border: 1px solid #ccd6e0;
+            }
+
+            .team-badge {
+                color: #34495e;
+                border: 1px solid #ccd6e0;
+            }
+
+            .critical {
+                color: red;
+                border: 1px solid red;
+            }
+
+            .high {
+                color: orange;
+                border: 1px solid orange;
+            }
+
+            .medium {
+                color: goldenrod;
+                border: 1px solid goldenrod;
+            }
+
+            .low {
+                color: green;
+                border: 1px solid green;
+            }
+
+            table {
+                border-collapse: collapse;
+                width: 100%;
+                margin-top: 15px;
+                background-color: #ffffff;
+            }
+
+            th, td {
+                border: 1px solid #ddd;
+                padding: 10px;
+                text-align: left;
+            }
+
+            th {
+                background-color: #2c3e50;
+                color: white;
+            }
+        </style>
+        </head>
+
+        <body>
+            <h2>IT Incident Auto-Triage Report</h2>
+
+            <div>
+                <div class="card">Total: 12</div>
+                <div class="card critical">Critical: 4</div>
+                <div class="card high">High: 1</div>
+                <div class="card medium">Medium: 3</div>
+                <div class="card low">Low: 4</div>
+            </div>
+
+            <div class="section">
+                <h3>Breakdown by Type</h3>
+                <span class="badge type-badge">App: 6</span><span class="badge type-badge">Security: 3</span><span class="badge type-badge">Network: 3</span>
+            </div>
+
+            <div class="section">
+                <h3>Breakdown by Severity</h3>
+                <span class="badge critical">critical: 4</span><span class="badge low">low: 4</span><span class="badge high">high: 1</span><span class="badge medium">medium: 3</span>
+            </div>
+
+            <div class="section">
+                <h3>Breakdown by Team</h3>
+                <span class="badge team-badge">DB Team: 1</span><span class="badge team-badge">Security Team: 4</span><span class="badge team-badge">App Team: 4</span><span class="badge team-badge">Network Team: 3</span>
+            </div>
+
+            <div class="section">
+                <h3>Incident Details</h3>
+
+                <table>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Severity</th>
+                        <th>Type</th>
+                        <th>Team</th>
+                        <th>ServiceNow</th>
+                        <th>Jira</th>
+                        <th>Azure</th>
+                    </tr>
+        
+                    <tr>
+                        <td>INC001</td>
+                        <td>Database connection timeout on prod-db-01</td>
+                        <td class="critical">critical</td>
+                        <td>App</td>
+                        <td>DB Team</td>
+                        <td>INC0010022</td>
+                        <td>PYT-19</td>
+                        <td>56</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC002</td>
+                        <td>Suspicious login attempts from unknown IP</td>
+                        <td class="low">low</td>
+                        <td>Security</td>
+                        <td>Security Team</td>
+                        <td>INC0010023</td>
+                        <td>PYT-20</td>
+                        <td>57</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC003</td>
+                        <td>Checkout service returning NullPointerException</td>
+                        <td class="low">low</td>
+                        <td>App</td>
+                        <td>App Team</td>
+                        <td>INC0010024</td>
+                        <td>PYT-21</td>
+                        <td>58</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC004</td>
+                        <td>Network switch offline in DC rack B</td>
+                        <td class="critical">critical</td>
+                        <td>Network</td>
+                        <td>Network Team</td>
+                        <td>INC0010025</td>
+                        <td>PYT-22</td>
+                        <td>59</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC005</td>
+                        <td>Ransomware signature detected on workstation</td>
+                        <td class="critical">critical</td>
+                        <td>Security</td>
+                        <td>Security Team</td>
+                        <td>INC0010026</td>
+                        <td>PYT-23</td>
+                        <td>60</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC006</td>
+                        <td>Payment gateway timeout Stripe API 503</td>
+                        <td class="high">high</td>
+                        <td>App</td>
+                        <td>App Team</td>
+                        <td>INC0010027</td>
+                        <td>PYT-24</td>
+                        <td>61</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC007</td>
+                        <td>Intermittent packet loss on VLAN 30</td>
+                        <td class="medium">medium</td>
+                        <td>Network</td>
+                        <td>Network Team</td>
+                        <td>INC0010028</td>
+                        <td>PYT-25</td>
+                        <td>62</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC008</td>
+                        <td>Phishing email reported by employees</td>
+                        <td class="low">low</td>
+                        <td>Security</td>
+                        <td>Security Team</td>
+                        <td>INC0010029</td>
+                        <td>PYT-26</td>
+                        <td>63</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC009</td>
+                        <td>API response slow P95 latency 4.2s</td>
+                        <td class="medium">medium</td>
+                        <td>App</td>
+                        <td>App Team</td>
+                        <td>INC0010030</td>
+                        <td>PYT-27</td>
+                        <td>64</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC010</td>
+                        <td>Scheduled job failed non-production</td>
+                        <td class="critical">critical</td>
+                        <td>App</td>
+                        <td>App Team</td>
+                        <td>INC0010031</td>
+                        <td>PYT-28</td>
+                        <td>65</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC011</td>
+                        <td>Firewall rule misconfiguration found</td>
+                        <td class="low">low</td>
+                        <td>App</td>
+                        <td>Security Team</td>
+                        <td>INC0010032</td>
+                        <td>PYT-29</td>
+                        <td>66</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC012</td>
+                        <td>DNS resolution intermittent on network</td>
+                        <td class="medium">medium</td>
+                        <td>Network</td>
+                        <td>Network Team</td>
+                        <td>INC0010033</td>
+                        <td>PYT-30</td>
+                        <td>67</td>
+                    </tr>
+            
+                </table>
+            </div>
+        </body>
+        </html>
+        
